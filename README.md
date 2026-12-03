@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Minecraft-26.3-4CAF50" alt="Minecraft 26.3">
   <img src="https://img.shields.io/badge/Fabric-0.19.5%2B-2196F3" alt="Fabric Loader 0.19.5 or newer">
   <img src="https://img.shields.io/badge/Java-25-F89820" alt="Java 25">
-  <img src="https://img.shields.io/badge/License-Apache%202.0-lightgrey" alt="Apache 2.0 license">
+  <img src="https://img.shields.io/badge/License-GPLv3-lightgrey" alt="GPLv3 license">
 </p>
 
 <p align="center">
@@ -348,7 +348,7 @@ Further reading (German): [farms and machines](docs/farmen-und-maschinen.md) · 
 
 ## License
 
-Begleiter's own code is **Apache 2.0** – see [LICENSE](LICENSE). Three adapted Baritone components (`dev.begleiter.nav.NodeHeap` and `dev.begleiter.thirdparty.baritone`) are **LGPL-3.0-or-later**; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Every mod JAR contains the license texts and its buildable source in `META-INF/begleiter-sources.zip`.
+Begleiter's own code, unless separately marked, is **GPL-3.0-only** – see [LICENSE](LICENSE). Three adapted Baritone components (`dev.begleiter.nav.NodeHeap` and `dev.begleiter.thirdparty.baritone`) are **LGPL-3.0-or-later**; see [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Every mod JAR contains the license texts and its buildable source in `META-INF/begleiter-sources.zip`.
 
 Not affiliated with Mojang or Microsoft. Made by **Leak1337**.
 
@@ -356,4 +356,4 @@ Not affiliated with Mojang or Microsoft. Made by **Leak1337**.
 
 **Original project:** [Leak1337/begleiter](https://github.com/Leak1337/begleiter).
 
-The original project code is licensed under the [Apache License 2.0](LICENSE). When redistributing the code or a derivative, include the license and retain the applicable attribution in [NOTICE](NOTICE), which links to the original repository, as required by section 4. Separately licensed material remains subject to its own terms.
+The project's original code at this revision is licensed under [GPL-3.0-only](LICENSE), except where separate terms are stated. Distribution is subject to the GPL's corresponding source requirements. Under section 7(b), preserve the original repository URL in the attribution notice in [NOTICE](NOTICE) when distributing covered code, including copyrightable excerpts. Private use does not require disclosure. Earlier copies made available under [Apache 2.0](LICENSES/Apache-2.0.txt) retain their existing terms. Third-party material and files expressly licensed separately retain their own terms. This does not license the game or its files.

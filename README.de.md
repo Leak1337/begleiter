@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/Minecraft-26.3-4CAF50" alt="Minecraft 26.3">
   <img src="https://img.shields.io/badge/Fabric-0.19.5%2B-2196F3" alt="Fabric Loader 0.19.5 oder neuer">
   <img src="https://img.shields.io/badge/Java-25-F89820" alt="Java 25">
-  <img src="https://img.shields.io/badge/Lizenz-Apache%202.0-lightgrey" alt="Apache-2.0-Lizenz">
+  <img src="https://img.shields.io/badge/Lizenz-GPLv3-lightgrey" alt="GPLv3-Lizenz">
 </p>
 
 <p align="center">
@@ -348,7 +348,7 @@ Mehr dazu: [Farmen und Maschinen](docs/farmen-und-maschinen.md) · [Speicherung 
 
 ## Lizenz
 
-Der eigene Code steht unter **Apache 2.0** – siehe [LICENSE](LICENSE). Drei angepasste Baritone-Bestandteile (`dev.begleiter.nav.NodeHeap` und `dev.begleiter.thirdparty.baritone`) stehen unter **LGPL-3.0-or-later**; siehe [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Jede Mod-JAR enthält die Lizenztexte und ihren baubaren Quellcode in `META-INF/begleiter-sources.zip`.
+Der eigene Code steht, sofern nicht anders gekennzeichnet, unter **GPL-3.0-only** – siehe [LICENSE](LICENSE). Drei angepasste Baritone-Bestandteile (`dev.begleiter.nav.NodeHeap` und `dev.begleiter.thirdparty.baritone`) stehen unter **LGPL-3.0-or-later**; siehe [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md). Jede Mod-JAR enthält die Lizenztexte und ihren baubaren Quellcode in `META-INF/begleiter-sources.zip`.
 
 Nicht mit Mojang oder Microsoft verbunden. Entwickelt von **Leak1337**.
 
@@ -356,4 +356,4 @@ Nicht mit Mojang oder Microsoft verbunden. Entwickelt von **Leak1337**.
 
 **Original-Repository:** [Leak1337/begleiter](https://github.com/Leak1337/begleiter).
 
-Der eigene Projektcode steht unter der [Apache License 2.0](LICENSE). Wenn du den Code oder eine bearbeitete Fassung weitergibst, lege den Lizenztext bei und behalte den zutreffenden Herkunftshinweis aus [NOTICE](NOTICE) gemäß Abschnitt 4 bei. Für separat lizenziertes Material gelten dessen eigene Bedingungen.
+Der eigene, nicht separat gekennzeichnete Projektcode auf diesem Stand steht unter [GPL-3.0-only](LICENSE). Bei Weitergabe gelten die Quellcodepflichten der GPL. Gemäß § 7(b) muss der Herkunftshinweis mit dem Link zum Original-Repository aus [NOTICE](NOTICE) bei übernommenem geschütztem Code erhalten bleiben, auch in Ausschnitten. Die reine private Nutzung löst keine Pflicht zur Offenlegung aus. Für bereits unter [Apache 2.0](LICENSES/Apache-2.0.txt) bereitgestellte Fassungen bleiben die damaligen Rechte bestehen. Fremdmaterial und ausdrücklich anders lizenzierte Dateien behalten ihre eigenen Bedingungen. Das Spiel und seine Dateien werden dadurch nicht lizenziert.
